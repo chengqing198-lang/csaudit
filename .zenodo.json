@@ -1,0 +1,21 @@
+{
+  "title": "csaudit: Three-gate diagnostics for citizen science",
+  "description": "Python tools for auditing effort confounding, attention bias and sampling completeness in citizen-science observations.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "affiliation": "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation; University of Chinese Academy of Sciences",
+      "orcid": "0009-0005-4884-3861"
+    }
+  ],
+  "keywords": [
+    "citizen science",
+    "sampling effort",
+    "spatial bias",
+    "rarefaction"
+  ]
+}

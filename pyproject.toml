@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csaudit"
+version = "1.0.0"
+description = "Audit effort confounding, attention bias and sampling completeness in citizen science."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Chenchen Wang", email = "wangchengzhi22@mails.ucas.ac.cn"}]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "statsmodels>=0.14"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+csaudit = "csaudit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/chengqing198-lang/csaudit"
+Repository = "https://github.com/chengqing198-lang/csaudit"
+
+[tool.setuptools]
+packages = ["csaudit"]
