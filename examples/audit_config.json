@@ -1,0 +1,33 @@
+{
+  "study": "Synthetic panel",
+  "gate1": {
+    "outcome": "outcome",
+    "treatment": "exposure",
+    "effort_num_col": "effort",
+    "effort_den_col": "observers",
+    "controls": [
+      "habitat"
+    ],
+    "entity_col": "site",
+    "time_col": "period"
+  },
+  "gate2": {
+    "outcome_col": "outcome",
+    "base_covariates": [
+      "habitat"
+    ],
+    "attention_covariates": [
+      "attention"
+    ],
+    "group_col": "block"
+  },
+  "gate3": {
+    "count_col": "count",
+    "area_col": "area"
+  },
+  "thresholds": {
+    "max_relative_beta_change": 0.3,
+    "max_abs_attention_rho": 0.2,
+    "min_fraction_safe": 0.8
+  }
+}
